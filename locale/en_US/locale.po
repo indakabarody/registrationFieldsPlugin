@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: registrationFields\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-01 00:00+0000\n"
+"PO-Revision-Date: 2026-06-01 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.registrationFields.displayName"
+msgstr "Registration Fields Plugin"
+
+msgid "plugins.generic.registrationFields.description"
+msgstr "A plugin to add customizable fields such as phone number to the registration form."
+
+msgid "plugins.generic.registrationFields.settings.phoneFieldLabel"
+msgstr "Phone Field Label"
+
+msgid "plugins.generic.registrationFields.settings.phoneFieldDescription"
+msgstr "Phone Field Description"
+
+msgid "plugins.generic.registrationFields.settings.phoneFieldRequired"
+msgstr "Make phone field mandatory"
+
+msgid "plugins.generic.registrationFields.phone"
+msgstr "Phone"
+
+msgid "plugins.generic.registrationFields.phoneWhatsapp"
+msgstr "Phone / WhatsApp"
+
+msgid "plugins.generic.registrationFields.phoneRequired"
+msgstr "Phone number is required."
